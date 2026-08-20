@@ -166,7 +166,7 @@ The project helped me practice the complete EDA process, from understanding and 
 
 The project uses the `student-mat.csv` and `student-por.csv` datasets provided for the Student Alcohol Consumption EDA project.
 
-The datasets contain information about students' academic performance, social behavior, family background, and alcohol consumption.
+The datasets contain information about students' academic performance, social behavior, family background, and alcohol consumption
 
 ## Author
 
